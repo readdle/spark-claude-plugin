@@ -523,7 +523,7 @@ To put an image in the text instead of the attachment list, attach it and show i
 
 #### Files from a sandbox
 
-`attach` takes paths on the user's computer - MCP has no way to send the file's bytes. A file that exists only in your sandbox (an upload, or a file you created in a Cowork session) can't be read from there: save a copy to `~/Downloads` first and attach that path. Spark can read `~/Downloads` on every build, and an error for an unreadable path says the same.
+`attach` takes paths on the user's computer - MCP has no way to send the file's bytes. A file that exists only in your sandbox (an upload, or a file you created) can't be read from there: save a copy to `~/Downloads` first and attach that path. Spark can read `~/Downloads` on every build, and an error for an unreadable path says the same.
 
 Apply a saved template (run `template` first to learn its manual placeholders):
 
